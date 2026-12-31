@@ -1,0 +1,12 @@
+{
+  "best_model": "LogisticRegression",
+  "validation_accuracy": 0.6071362543908301,
+  "validation_macro_f1": 0.3465806616032975,
+  "validation_weighted_f1": 0.575215853964196,
+  "test_accuracy": 0.6148523985239852,
+  "test_macro_f1": 0.35735503853123124,
+  "test_weighted_f1": 0.5844393647815351,
+  "n_train": 54086,
+  "n_test": 54200,
+  "n_genres": 27
+}

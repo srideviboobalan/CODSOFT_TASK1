@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Large dataset files (download separately into Genre Classification Dataset/)
+Genre Classification Dataset/train_data.txt
+Genre Classification Dataset/test_data.txt
+Genre Classification Dataset/test_data_solution.txt
+
+# Trained model artifact (regenerate with: python movie_genre_classifier.py train)
+model/*.joblib
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
